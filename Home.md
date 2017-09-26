@@ -15,8 +15,7 @@ Welcome to the kaisetsu-procps-ng wiki!
 - todo
 ```
 rm -rf kaisetsu-CoreUtils # not install jenkins github plugin
-git clone https://github.com/nanaka-inside/kaisetsu-CoreUtils.git
-cd kaisetsu-CoreUtils
-# git checkout 6th
+git clone https://github.com/tboffice/kaisetsu-procps-ng
+cd kaisetsu-procps-ng
 PATH=${PATH}:/usr/local/texlive/2015/bin/x86_64-linux/ make latexpdfja
 ```
